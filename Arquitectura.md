@@ -1,4 +1,4 @@
-
+De click en el siguiente enlace para visualizar el documento de arquitectura
 [Documento de Arquitectura](https://github.com/ELISAANGULO/Desarrollo_Software_Nube/files/11240759/Proyecto.1.entrega.1.-.Arquitectura.conclusiones.y.consideraciones.pdf)
 
 # 1. MODELO DE CONTEXTO
