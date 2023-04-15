@@ -1,5 +1,5 @@
 
-[Proyecto 1 entrega 1 - Arquitectura, conclusiones y consideraciones.pdf](https://github.com/ELISAANGULO/Desarrollo_Software_Nube/files/11240759/Proyecto.1.entrega.1.-.Arquitectura.conclusiones.y.consideraciones.pdf)
+[Documento de Arquitectura](https://github.com/ELISAANGULO/Desarrollo_Software_Nube/files/11240759/Proyecto.1.entrega.1.-.Arquitectura.conclusiones.y.consideraciones.pdf)
 
 # 1. MODELO DE CONTEXTO
 
