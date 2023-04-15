@@ -1,6 +1,6 @@
-**API PARA LA APLICACIÓN CONVERSOR**
+# **API PARA LA APLICACIÓN CONVERSOR**
 
-COMANDOS Y CONSULTAS
+### COMANDOS Y CONSULTAS
 
 1) **Signin:** Registro de usuario (Se requiere Usuario, contraseña y correo). **POST**
 2) **Login:** Ingreso del usuario (Se requiere Usuario y contraseña), se valida que el no exista un mismo usuario creado mas de una vez. **POST**
