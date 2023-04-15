@@ -4,8 +4,7 @@
 * [Funcionamiento](Funcionamiento)
 * [Arquitectura](Arquitectura)
 * [Escenario](Escenario)
-* [Prubas](Pruebas)
-* [Escenario](Escenario)
+* [Pruebas](Pruebas)
 * [Video_presentación_API](Video_presentación_API)
 * [Retool](Retool)
 -------------------------------------
