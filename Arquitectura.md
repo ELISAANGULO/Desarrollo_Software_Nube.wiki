@@ -1,6 +1,6 @@
 # 1. MODELO DE CONTEXTO
 
-![Diagrama de contexto](https://user-images.githubusercontent.com/65684643/232195543-6e12acab-d44e-4a77-83c6-bba7a0905f67.jpg)
+![image](https://user-images.githubusercontent.com/65684643/232196171-f9f1dd21-0471-4d57-a964-a211304aa88d.png)
 
 # 2.MODELO DE DOMINIO
 ![image](https://user-images.githubusercontent.com/65684643/232195906-1cd33f1c-f06d-4a8d-9e15-a1dc527f6ae4.png)
