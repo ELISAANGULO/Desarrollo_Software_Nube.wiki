@@ -6,7 +6,6 @@
 ![Diagrama de dominio](https://user-images.githubusercontent.com/65684643/232195593-c4fcf451-c39b-4e17-9a51-6ee7a2fd6e35.jpg)
 
 # 3. MODELO DE COMPONENTES
-![Diagrama de componentes](https://user-images.githubusercontent.com/65684643/232195629-9116d025-4d5b-4c03-b711-f8681e3ab2fe.jpg)
-
+![image](https://user-images.githubusercontent.com/65684643/232195816-9d90d9cc-966f-4df3-90ec-500850029a17.png)
 # 4. MODELO DE CONCURRENCIA
 ![Diagrama de concurrencia](https://user-images.githubusercontent.com/65684643/232195692-5323e155-e7d2-410b-afff-3b7b63e5c1ae.jpg)
