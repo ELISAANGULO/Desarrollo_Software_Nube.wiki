@@ -1,4 +1,4 @@
-# Desarrollo_Software_Nube
+# INSTALACION
 Repositorio para la asignatura de Cloud
 
 Aplicacion realizada en python para ejecutar tenga en cuenta las instalaciones para probarla 
