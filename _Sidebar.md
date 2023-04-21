@@ -8,6 +8,5 @@
 * [Video_presentación_API](Video_presentación_API)
 * [Retool](Retool)
 -------------------------------------
-#SEMANA 3
 
-*[KLUVIN APTEEKKI](KLUVIN APTEEKKI)
+* [KLUVIN APTEEKKI](KLUVIN APTEEKKI)
