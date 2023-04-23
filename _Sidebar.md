@@ -12,3 +12,4 @@
 
 * [KLUVIN-APTEEKKI](KLUVIN-APTEEKKI)
 * [Escenarios y resultados de las pruebas de estrés](Escenarios-resultados-pruebas)
+* [Arquitectura, conclusiones y consideraciones](Arquitectura-conclusiones-consideraciones)
