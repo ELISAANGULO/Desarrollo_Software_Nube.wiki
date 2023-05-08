@@ -1,4 +1,4 @@
 # VIDEO PRESENTACIÓN DESPLIEGUE CONVERSOR SEMANA 5
 
 
-En este enlace se encuentra el video de la presentación [CLIC]([https://uniandes-my.sharepoint.com/:v:/r/personal/c_guevarat_uniandes_edu_co/Documents/Gra[…]3%B3n%20de%20la%20reuni%C3%B3n.mp4?csf=1&web=1&e=BtAfnu](https://uniandes-my.sharepoint.com/:v:/r/personal/c_guevarat_uniandes_edu_co/Documents/Grabaciones/Trabajo%20de%20equipo-20230507_204329-Grabaci%C3%B3n%20de%20la%20reuni%C3%B3n.mp4?csf=1&web=1&e=BtAfnu)
+En este enlace se encuentra el video de la presentación [CLIC](https://uniandes-my.sharepoint.com/personal/c_guevarat_uniandes_edu_co/_layouts/15/stream.aspx?id=%2Fpersonal%2Fc%5Fguevarat%5Funiandes%5Fedu%5Fco%2FDocuments%2FGrabaciones%2FTrabajo%20de%20equipo%2D20230507%5F204329%2DGrabaci%C3%B3n%20de%20la%20reuni%C3%B3n%2Emp4)
