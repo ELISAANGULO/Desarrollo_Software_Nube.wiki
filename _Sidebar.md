@@ -19,6 +19,6 @@
 #SEMANA 5
 
 * [Caso estudio sin alta disponibilidad](Sin-alta-disponibilidad)
-* [Escenarios y resultados de las pruebas de estrés Semana 5](Escenarios-resultados-pruebas-semana 5)
+* [Escenarios y resultados de las pruebas de estrés Semana 5](Escenarios-resultados-pruebas-semana-5)
 * [Arquitectura, conclusiones y consideraciones](Arquitectura-conclusiones-consideraciones)
 * [Video-presentación-despliegue](Video-presentación-despliegue)
