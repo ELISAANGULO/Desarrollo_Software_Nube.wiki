@@ -1,0 +1,1 @@
+En este documento se encuentra el taller:** Arquitectura caso de estudio en la nube pública con alta disponibilidad**
