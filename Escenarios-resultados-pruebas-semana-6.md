@@ -1,0 +1,1 @@
+[ESCENARIOS DE PRUEBA SEMANA 6.pdf](https://github.com/ELISAANGULO/Desarrollo_Software_Nube/files/11473849/ESCENARIOS.DE.PRUEBA.SEMANA.6.pdf)
