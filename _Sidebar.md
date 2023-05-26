@@ -30,3 +30,7 @@
 * [Escenarios y resultados de las pruebas de estrés Semana 6](Escenarios-resultados-pruebas-semana-6)
 * [Arquitectura, conclusiones y consideraciones Semana 6](Arquitectura-conclusiones-consideraciones-semana-6)
 * [Video-presentación-despliegue-Semana6](Video-presentación-despliegue-semana6)
+
+-------------------------------------
+#SEMANA 8
+* [Escenarios y resultados de las pruebas de estrés Semana 8](Escenarios-resultados-pruebas-semana-8)
