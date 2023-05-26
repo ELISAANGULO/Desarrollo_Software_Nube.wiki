@@ -34,3 +34,4 @@
 -------------------------------------
 #SEMANA 8
 * [Escenarios y resultados de las pruebas de estrés Semana 8](Escenarios-resultados-pruebas-semana-8)
+* [Arquitectura, conclusiones y consideraciones Semana 8](Arquitectura-conclusiones-consideraciones-semana-8)
